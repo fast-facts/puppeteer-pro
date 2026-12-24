@@ -38,7 +38,7 @@
   },
   "dependencies": {
     "fingerprint-injector": "^3.0.0",
-    "ghost-cursor": "^1.4.2",
+    "ghost-cursor": "^1.4.4",
     "user-agents": "^2.1.247"
   },
   "devDependencies": {
