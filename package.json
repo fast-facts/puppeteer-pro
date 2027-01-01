@@ -39,7 +39,7 @@
   "dependencies": {
     "fingerprint-injector": "^3.0.0",
     "ghost-cursor": "^1.4.4",
-    "user-agents": "^2.1.247"
+    "user-agents": "^2.1.277"
   },
   "devDependencies": {
     "@types/dotenv-safe": "^9.1.0",
